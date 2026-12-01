@@ -1,0 +1,24 @@
+{
+  "title": "Replication Package & Interactive Simulator: Transmission Bottlenecks, Licensing Delays, and Hydro-Thermal Rationing Risk in Colombia's Energy Transition: A Validated System Dynamics Study (2023--2050)",
+  "upload_type": "software",
+  "description": "Open-science replication archive and interactive RK4 flight simulator accompanying the study submitted to Energy Policy.",
+  "creators": [
+    {
+      "name": "Jorge Andrick Parra Valencia",
+      "affiliation": "Faculty of Engineering, Universidad Autónoma de Bucaramanga (UNAB), Bucaramanga, Colombia"
+    },
+    {
+      "name": "Isaac Dyner R.",
+      "affiliation": "Faculty of Engineering, Universidad Autónoma de Bucaramanga (UNAB), Bucaramanga, Colombia"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "System Dynamics",
+    "Open Science",
+    "RK4 Simulator",
+    "Energy Policy"
+  ],
+  "publication_date": "2026-12-01"
+}
